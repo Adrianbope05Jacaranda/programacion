@@ -8,7 +8,7 @@ public class ejercicio2 {
 Scanner sc= new Scanner(System.in);
 int inicio=0;
 int multiplo=0;
-int contador =0;
+int contador =1;
 String resultado ="";
 do{
 	System.out.println("introduce el numero que quieres que empieze: ");
@@ -22,7 +22,14 @@ do {
 }while (multiplo<0);
 
 
-System.out.println(resultado);
+	
+do {
+	inicio++;
+	if(inicio % multiplo ==0) {
+		contador++;
+		resultado+=inicio+" ";
 	}
-
+}while (contador<=10);
+System.out.println(resultado);
+}
 }
